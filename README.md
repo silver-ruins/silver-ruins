@@ -7,7 +7,7 @@ Inspiriting Web & Game Developer
 I'm a senior at \[College\] under a CIS degree, I've learned Java, C++, Python, SQL, and dipped my toes in JavaScript before. Using this degree, and what I learn from teachers and pears, and my art skills I hope to use it towards my interest in video games and internet ARGs.
 
 * 🌍  I'm based in \[Redacted\]
-* 🧠  I'm currently learning Web development, Financial Management, Leadership and Organizational Behavior, and Principles of Marketing this summer.  
+* 🧠  I'm currently learning many o' wonderful things.  
 * 👥  I'm looking to collaborate on Web and Game projects.
 * 💬  Also I play various FPS, 3PS, sandbox, table top, and indie horror games, I love to draw monsters, skulls, and all things eldritch horror.
 
